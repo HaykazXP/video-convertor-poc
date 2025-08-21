@@ -1,0 +1,107 @@
+# Video Converter - Git Ignore File
+
+# Uploaded files
+uploads/*
+!uploads/.gitkeep
+
+# Converted files
+converted/*
+!converted/.gitkeep
+
+# PHP
+*.log
+*.tmp
+.env
+.env.local
+.env.production
+
+# Composer
+vendor/
+composer.lock
+
+# IDE and Editor files
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+Thumbs.db
+
+# System files
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+
+# Temporary files
+tmp/
+temp/
+*.temp
+*.tmp
+
+# Log files
+*.log
+logs/
+error.log
+access.log
+
+# Cache files
+cache/
+*.cache
+
+# Backup files
+*.bak
+*.backup
+*.old
+
+# PHP specific
+.phpunit.result.cache
+phpunit.xml
+.php_cs.cache
+
+# Web server configs (sensitive)
+.htaccess.local
+nginx.conf.local
+
+# FFmpeg output logs
+ffmpeg_*.log
+
+# Large test files
+*.mp4
+*.avi
+*.mov
+*.wmv
+*.flv
+*.mkv
+*.m4v
+*.mpg
+*.mpeg
+*.webm
+test_videos/
+
+# Development
+node_modules/
+package-lock.json
+yarn.lock
+
+# Documentation builds
+docs/_build/
+docs/.doctrees/
+
+# Coverage reports
+coverage/
+*.coverage
+htmlcov/
+
+# Virtual environments
+venv/
+env/
+ENV/
+
+# Configuration files with sensitive data
+config.local.php
+database.local.php
